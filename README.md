@@ -415,15 +415,6 @@ To host the landing portal and distribute the application globally, Gestura is d
 
 ---
 
-## Website & Landing Page
-
-The web portal and landing page for **Gestura**:
-
-- **Live Website:** [Gestura Web Portal](https://main.d9h6fx0138k7u.amplifyapp.com/)
-- **Website Repository:** [Gestura Web Portal Repository](https://github.com/khushmangla88-ui/Gestura-Website)
-
----
-
 ## Acknowledgements
 
 - **[WLASL Dataset](https://github.com/dxli94/WLASL)** — Dongxu Li et al. (2020) — the benchmark ASL video dataset used for training
